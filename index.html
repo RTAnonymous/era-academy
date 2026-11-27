@@ -3,258 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ERA Academy | Free technology courses for Balochistan</title>
-<meta name="description" content="ERA Academy offers free beginner technology courses online for students in Balochistan, through the Cisco Networking Academy (Netacad). Launching January 2027.">
+<title>ERA Academy | It's the ERA of Computing</title>
+<meta name="description" content="ERA Academy teaches technology courses live online for learners everywhere, built on the Cisco Networking Academy (Netacad) curriculum. Free and professional courses in networking, cybersecurity, programming and more.">
 <meta property="og:title" content="ERA Academy | It's the ERA of Computing">
-<meta property="og:description" content="Free beginner technology courses, taught live online on weekends, for students in Balochistan.">
+<meta property="og:description" content="Technology education should not depend on which city you were born in.">
 <meta property="og:image" content="assets/era-logo-600.png">
 <meta name="theme-color" content="#0b2a4a">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-
-<!--
-  EDIT HERE: put your real links between the quotes, save, and push to GitHub.
-  Anything left empty is hidden (contact links) or shown as "opens soon" (sign-up button).
--->
-<script>
-  window.ERA_CONFIG = {
-    signupUrl: "",      // link to your sign-up form (for example a Google Form)
-    volunteerUrl: "",   // link to a form for people who want to teach or mentor
-    whatsappUrl: "",    // for example https://wa.me/92XXXXXXXXXX
-    email: "",          // for example hello@yourdomain.com
-    instagramUrl: "",
-    facebookUrl: ""
-  };
-</script>
-
-<style>
-  :root {
-    --navy: #0b2a4a;
-    --navy-2: #123a63;
-    --amber: #f59e0b;
-    --cyan: #38d5f2;
-    --teal: #0a6f8a;
-    --ink: #10243a;
-    --muted: #4a5d70;
-    --paper: #f3f8fb;
-    --white: #ffffff;
-    --line: #d5e2ec;
-    --display: "Montserrat", system-ui, sans-serif;
-    --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--body);
-    font-size: 1.0625rem;
-    line-height: 1.6;
-    -webkit-text-size-adjust: 100%;
-  }
-  img, svg { max-width: 100%; display: block; }
-  a { color: var(--teal); text-underline-offset: 3px; }
-  a:hover { color: var(--navy); }
-  :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 2px; }
-
-  .skip {
-    position: absolute; left: 1rem; top: -4rem;
-    background: var(--amber); color: var(--navy);
-    padding: .6rem 1rem; font-weight: 700; z-index: 20; border-radius: 4px;
-  }
-  .skip:focus { top: 1rem; }
-
-  .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
-
-  h1, h2, h3 { font-family: var(--display); line-height: 1.12; margin: 0; letter-spacing: -0.01em; }
-
-  /* ---------- Header ---------- */
-  .site-header { background: var(--navy); color: var(--white); }
-  .site-header .wrap {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 1rem; padding-block: .9rem;
-  }
-  .brand { display: flex; align-items: center; gap: .75rem; color: var(--white); text-decoration: none; }
-  .brand img { width: 46px; height: 46px; border-radius: 50%; }
-  .brand span { font-family: var(--display); font-weight: 700; font-size: 1.1rem; letter-spacing: .01em; }
-  .nav { display: none; gap: 1.6rem; }
-  .nav a { color: #cfe3f1; text-decoration: none; font-weight: 700; font-size: .95rem; }
-  .nav a:hover { color: var(--white); text-decoration: underline; }
-  @media (min-width: 760px) { .nav { display: flex; } }
-
-  /* ---------- Hero ---------- */
-  .hero { background: var(--navy); color: var(--white); }
-  .hero .wrap { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(1rem, 3vw, 2rem); }
-  .hero h1 {
-    font-weight: 800;
-    font-size: clamp(2.5rem, 8.2vw, 5.6rem);
-    max-width: 14ch;
-  }
-  .hero p.lead {
-    margin: 1.4rem 0 0;
-    max-width: 34rem;
-    font-size: clamp(1.1rem, 2.4vw, 1.3rem);
-    color: #d6e7f3;
-  }
-  .hero .when { margin: .9rem 0 0; color: var(--cyan); font-weight: 700; }
-  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
-  .btn {
-    display: inline-block; font-family: var(--display); font-weight: 700; font-size: 1rem;
-    padding: .9rem 1.5rem; border-radius: 999px; text-decoration: none;
-    border: 2px solid transparent; cursor: pointer;
-  }
-  .btn-primary { background: var(--amber); color: var(--navy); }
-  .btn-primary:hover { background: #ffb52e; color: var(--navy); }
-  .btn-ghost { border-color: rgba(255,255,255,.55); color: var(--white); }
-  .btn-ghost:hover { background: rgba(255,255,255,.1); color: var(--white); }
-  .btn.is-pending {
-    background: transparent; border-color: rgba(255,255,255,.35); color: #b9d0e2;
-    cursor: default; pointer-events: none;
-  }
-  .join .btn.is-pending { border-color: var(--line); color: var(--muted); }
-
-  /* The horizon: the one animated moment on the page */
-  .horizon { display: block; width: 100%; height: auto; }
-  .sun { animation: rise 1.6s cubic-bezier(.2,.7,.2,1) .2s both; }
-  .ray { transform-box: fill-box; transform-origin: center bottom; animation: ray .7s ease-out both; }
-  .ray:nth-of-type(1) { animation-delay: 1.3s; }
-  .ray:nth-of-type(2) { animation-delay: 1.4s; }
-  .ray:nth-of-type(3) { animation-delay: 1.5s; }
-  .ray:nth-of-type(4) { animation-delay: 1.6s; }
-  .ray:nth-of-type(5) { animation-delay: 1.7s; }
-  @keyframes rise { from { transform: translateY(105px); } to { transform: translateY(0); } }
-  @keyframes ray { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
-  @media (prefers-reduced-motion: reduce) {
-    .sun, .ray { animation: none; }
-    html { scroll-behavior: auto; }
-  }
-
-  /* ---------- Sections ---------- */
-  section { padding-block: clamp(3rem, 7vw, 5.5rem); }
-  section + section { border-top: 1px solid var(--line); }
-  .section-head { max-width: 40rem; margin-bottom: 2.2rem; }
-  .section-head h2 { font-size: clamp(1.8rem, 4.4vw, 2.7rem); font-weight: 800; color: var(--navy); }
-  .section-head p { margin: .9rem 0 0; color: var(--muted); }
-
-  .mission { background: var(--white); }
-  .mission blockquote {
-    margin: 0; max-width: 46rem;
-    font-family: var(--display); font-weight: 700;
-    font-size: clamp(1.5rem, 3.6vw, 2.3rem); line-height: 1.25; color: var(--navy);
-  }
-  .mission p { max-width: 38rem; margin: 1.4rem 0 0; color: var(--muted); }
-
-  /* Courses */
-  .course-list {
-    list-style: none; margin: 0; padding: 0;
-    display: grid; gap: 0; grid-template-columns: 1fr;
-    border-top: 2px solid var(--navy);
-  }
-  .course-list li { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
-  .course-list h3 { font-size: 1.12rem; font-weight: 700; color: var(--navy); }
-  .course-list p { margin: .3rem 0 0; color: var(--muted); }
-  @media (min-width: 760px) {
-    .course-list { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
-  }
-
-  .path-wrap { margin-top: 3.4rem; }
-  .path-wrap h3 { font-size: 1.4rem; font-weight: 800; color: var(--navy); }
-  .path-wrap > p { max-width: 38rem; color: var(--muted); margin: .6rem 0 0; }
-  .path {
-    list-style: none; margin: 1.8rem 0 0; padding: 0 0 0 1.6rem;
-    border-left: 3px solid var(--amber);
-    display: grid; gap: 1.2rem;
-  }
-  .path li { position: relative; }
-  .path li::before {
-    content: ""; position: absolute; left: calc(-1.6rem - 8px); top: .5em;
-    width: 13px; height: 13px; border-radius: 50%;
-    background: var(--cyan); border: 3px solid var(--paper);
-    box-shadow: 0 0 0 2px var(--navy);
-  }
-  .path strong { font-family: var(--display); color: var(--navy); }
-  .path span { display: block; color: var(--muted); font-size: .98rem; }
-
-  /* How classes work */
-  .how { background: var(--navy); color: var(--white); border-top: 0; }
-  .how .section-head h2 { color: var(--white); }
-  .how .section-head p { color: #c3d9ea; }
-  .facts { display: grid; gap: 1.6rem; grid-template-columns: 1fr; margin: 0; padding: 0; list-style: none; }
-  .facts li { border-top: 3px solid var(--amber); padding-top: 1rem; }
-  .facts h3 { font-size: 1.15rem; font-weight: 700; }
-  .facts p { margin: .45rem 0 0; color: #cfe2f0; }
-  @media (min-width: 760px) { .facts { grid-template-columns: repeat(2, 1fr); gap: 2rem 3rem; } }
-  @media (min-width: 1000px) { .facts { grid-template-columns: repeat(4, 1fr); gap: 2rem; } }
-
-  /* Also coming */
-  .later-list { display: grid; gap: 1.5rem; grid-template-columns: 1fr; margin: 0; padding: 0; list-style: none; }
-  .later-list h3 { font-size: 1.15rem; font-weight: 700; color: var(--navy); }
-  .later-list p { margin: .35rem 0 0; color: var(--muted); }
-  @media (min-width: 760px) { .later-list { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; } }
-
-  /* Join */
-  .join { background: var(--white); }
-  .join-grid { display: grid; gap: 2.5rem; grid-template-columns: 1fr; }
-  @media (min-width: 860px) { .join-grid { grid-template-columns: 1.2fr 1fr; gap: 4rem; } }
-  .join h2 { font-size: clamp(1.8rem, 4.4vw, 2.7rem); font-weight: 800; color: var(--navy); }
-  .join p { color: var(--muted); max-width: 34rem; margin: .9rem 0 0; }
-  .join .actions { margin-top: 1.6rem; }
-  .join .btn-ghost { border-color: var(--navy); color: var(--navy); }
-  .join .btn-ghost:hover { background: var(--paper); color: var(--navy); }
-  .join h3 { font-size: 1.3rem; font-weight: 800; color: var(--navy); }
-  .contact { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .6rem; }
-  .contact a { font-weight: 700; }
-
-  /* Footer */
-  .site-footer { background: var(--navy); color: #c3d9ea; padding-block: 3rem 2.2rem; font-size: .95rem; }
-  .foot { display: grid; gap: 2rem; grid-template-columns: 1fr; align-items: center; }
-  @media (min-width: 760px) { .foot { grid-template-columns: 170px 1fr; gap: 3rem; } }
-  .foot img { width: 150px; height: 150px; border-radius: 50%; }
-  .foot p { margin: 0 0 .7rem; max-width: 44rem; }
-  .foot strong { color: var(--white); font-family: var(--display); }
-  .fine { font-size: .85rem; color: #9db8cf; }
-</style>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="site-config.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="ERA Academy home">
+    <a class="brand" href="index.html" aria-label="ERA Academy home">
       <img src="assets/era-logo-600.png" alt="" width="46" height="46">
       <span>ERA Academy</span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#courses">Courses</a>
-      <a href="#how">How classes work</a>
-      <a href="#join">Join</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a class="nav-cta" href="#" data-config="signupUrl">Register</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <div class="hero" id="top">
+  <div class="hero">
     <div class="wrap">
       <h1>It&rsquo;s the ERA of Computing.</h1>
-      <p class="lead">Free beginner technology courses for students in Balochistan, taught live online and built on the Cisco Networking Academy (Netacad) curriculum.</p>
-      <p class="when">Launching January 2027. Live classes on weekends.</p>
+      <p class="lead">Technology courses taught live online, for learners everywhere. Built on the Cisco Networking Academy (Netacad) curriculum.</p>
+      <p class="batch" data-config="nextBatch">Next batch begins <span data-fill></span>.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#join" data-config="signupUrl" data-pending="Sign-up opens soon">Register your interest</a>
-        <a class="btn btn-ghost" href="#courses">See the courses</a>
+        <a class="btn btn-primary" href="courses.html">Explore courses</a>
+        <a class="btn btn-ghost" href="#" data-config="signupUrl">Register</a>
       </div>
     </div>
 
     <svg class="horizon" viewBox="0 0 1200 230" role="img" aria-label="A sun rising over a horizon, with glowing network points on its rays" preserveAspectRatio="xMidYMax meet">
-      <defs>
-        <clipPath id="sky"><rect x="0" y="0" width="1200" height="200"/></clipPath>
-      </defs>
+      <defs><clipPath id="sky"><rect x="0" y="0" width="1200" height="200"/></clipPath></defs>
       <g clip-path="url(#sky)">
-        <g class="sun">
-          <path d="M520 200 A80 80 0 0 1 680 200 Z" fill="#f59e0b"/>
-        </g>
+        <g class="sun"><path d="M520 200 A80 80 0 0 1 680 200 Z" fill="#f59e0b"/></g>
       </g>
       <g stroke="#f59e0b" stroke-width="6" stroke-linecap="round" fill="#38d5f2">
         <g class="ray"><line x1="448" y1="168" x2="498" y2="184"/><circle cx="438" cy="165" r="10" stroke="none"/></g>
@@ -268,40 +63,45 @@
     </svg>
   </div>
 
-  <section class="mission" aria-labelledby="mission-title">
+  <section class="statement" aria-label="Our belief">
     <div class="wrap">
-      <h2 id="mission-title" class="visually-hidden" style="position:absolute;left:-9999px">Our mission</h2>
       <blockquote>Technology education should not depend on which city you were born in.</blockquote>
-      <p>In much of Balochistan, students rarely get the chance to learn networking, cybersecurity or programming properly. ERA Academy exists to change that: real skills, honest guidance about where they lead, and no fee for the first step.</p>
+      <p>ERA Academy exists to make technology education available to everyone, and to show students the opportunities that computer science and related fields hold, including the ones most people overlook.</p>
+      <p class="more"><a href="about.html">Read our vision</a></p>
     </div>
   </section>
 
-  <section id="courses" aria-labelledby="courses-title">
+  <section aria-labelledby="tracks-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="courses-title">Start with a free course</h2>
-        <p>Our beginner courses cost nothing. Which courses run in each batch will be announced before every intake.</p>
+        <h2 id="tracks-title">Learn the skills. Get the guidance.</h2>
+        <p>Start with a free course, then move on to professional courses and one-to-one direction.</p>
       </div>
-      <ul class="course-list">
-        <li><h3>Introduction to Networking</h3><p>How computers and networks connect and talk to each other.</p></li>
-        <li><h3>Introduction to Packet Tracer</h3><p>Build and test virtual networks with Cisco&rsquo;s simulator.</p></li>
-        <li><h3>Introduction to Cybersecurity</h3><p>How attacks happen and how people stay safe online.</p></li>
-        <li><h3>Introduction to Data Science</h3><p>What data is and how it turns into decisions.</p></li>
-        <li><h3>Digital Awareness</h3><p>Use the internet, accounts and everyday tools safely and well.</p></li>
-        <li><h3>Operating System Basics</h3><p>How an operating system runs a computer.</p></li>
-        <li><h3>Linux Essentials</h3><p>Get comfortable working at the Linux command line.</p></li>
-        <li><h3>Python Essentials</h3><p>Write your first programs in Python.</p></li>
-      </ul>
-
-      <div class="path-wrap">
-        <h3>Then go further</h3>
-        <p>After the free courses we plan to open professional courses with live, limited-seat classes and a small fee. Dates and fees will be announced here.</p>
-        <ol class="path">
-          <li><strong>IT Essentials</strong><span>Computer hardware, software and troubleshooting.</span></li>
-          <li><strong>CCNA: Introduction to Networks</strong><span>The foundation of the CCNA path.</span></li>
-          <li><strong>CCNA: Switching, Routing and Wireless Essentials</strong><span>Build and secure larger local networks.</span></li>
-          <li><strong>CCNA: Enterprise Networking, Security and Automation</strong><span>Wide area networks, security and automation.</span></li>
-        </ol>
+      <div class="tracks">
+        <div class="track">
+          <h3>Free courses</h3>
+          <p>Every free Netacad course is free with us too, taught live and recorded for the batch.</p>
+          <ul>
+            <li>Introduction to Cybersecurity</li>
+            <li>Networking Basics</li>
+            <li>Python Essentials 1</li>
+            <li>Introduction to Modern AI</li>
+            <li>Ethical Hacker</li>
+          </ul>
+          <a class="go" href="courses.html#free">See all free courses</a>
+        </div>
+        <div class="track paid">
+          <h3>Professional courses</h3>
+          <p>Certification-path courses in live, limited-seat classes, plus guidance for your career and your English.</p>
+          <ul>
+            <li>IT Essentials</li>
+            <li>CCNA and CCNP</li>
+            <li>Linux</li>
+            <li>Career counselling</li>
+            <li>IELTS preparation</li>
+          </ul>
+          <a class="go" href="courses.html#paid">See professional courses</a>
+        </div>
       </div>
     </div>
   </section>
@@ -313,48 +113,32 @@
         <p>Everything is online, so all you need is a laptop or phone and an internet connection.</p>
       </div>
       <ul class="facts">
-        <li><h3>Live on weekends</h3><p>Teacher-led sessions on Saturday and Sunday, so school and college stay first.</p></li>
+        <li><h3>Live on weekends</h3><p>Teacher-led sessions on Saturday and Sunday, so school, college and work stay first.</p></li>
         <li><h3>Missed a class?</h3><p>Sessions are recorded. Students in a batch can watch their own batch&rsquo;s recordings.</p></li>
         <li><h3>Learn at your pace</h3><p>Course material lives on the Netacad portal, linked to your email. Finish when you are ready.</p></li>
-        <li><h3>Earn a certificate</h3><p>Complete the course on Netacad to earn its course certificate, where the course offers one.</p></li>
+        <li><h3>Earn recognition</h3><p>Complete the course on Netacad to earn its digital badge or certificate, where the course offers one.</p></li>
       </ul>
     </div>
   </section>
 
-  <section aria-labelledby="later-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="later-title">More on the way</h2>
-        <p>Technical skills are only part of getting ahead. We also plan to offer:</p>
-      </div>
-      <ul class="later-list">
-        <li><h3>Career counselling</h3><p>Learn which fields exist in computing and what each one involves, before you choose.</p></li>
-        <li><h3>English and IELTS preparation</h3><p>Build the English you need for study and for work.</p></li>
-        <li><h3>Leadership courses</h3><p>Skills for leading teams and projects.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="join" id="join" aria-labelledby="join-title">
-    <div class="wrap join-grid">
-      <div>
-        <h2 id="join-title">Be in the first batch</h2>
-        <p>School, college and university students can register. Age requirements follow Netacad&rsquo;s rules for each course. Tell us who you are and which course you want, and we will contact you before classes begin.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#join" data-config="signupUrl" data-pending="Sign-up opens soon">Register your interest</a>
-        </div>
+  <section class="join on-light" data-any="signupUrl,volunteerUrl,whatsappUrl,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
+    <div class="wrap join-grid two">
+      <div data-config="signupUrl">
+        <h2 id="join-title" class="h2">Join the next batch</h2>
+        <p>Tell us who you are and which course you want. We will contact you with everything you need to begin.</p>
+        <div class="actions"><a class="btn btn-primary" href="#">Register</a></div>
       </div>
       <div>
-        <h3>Want to teach or mentor?</h3>
-        <p>We are looking for students and graduates who have already achieved something in computing and want to help others do the same.</p>
-        <div class="actions">
-          <a class="btn btn-ghost" href="#join" data-config="volunteerUrl" data-pending="Volunteer sign-up opens soon">Volunteer with us</a>
+        <div data-config="volunteerUrl">
+          <h3>Want to teach or mentor?</h3>
+          <p>We welcome students and graduates who have already achieved something in computing and want to help others do the same.</p>
+          <div class="actions"><a class="btn btn-ghost" href="#">Volunteer with us</a></div>
         </div>
         <ul class="contact">
-          <li data-config="whatsappUrl"><a href="#" data-link="whatsappUrl">Message us on WhatsApp</a></li>
-          <li data-config="email"><a href="#" data-link="email">Email us</a></li>
-          <li data-config="instagramUrl"><a href="#" data-link="instagramUrl">Instagram</a></li>
-          <li data-config="facebookUrl"><a href="#" data-link="facebookUrl">Facebook</a></li>
+          <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
+          <li data-config="email"><a href="#">Email us</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
         </ul>
       </div>
     </div>
@@ -366,36 +150,11 @@
     <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="150" height="150">
     <div>
       <p><strong>ERA Academy</strong> &ndash; Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
-      <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco.</p>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a></nav>
+      <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
     </div>
   </div>
 </footer>
-
-<script>
-(function () {
-  var cfg = window.ERA_CONFIG || {};
-  function val(k) { return (cfg[k] || "").trim(); }
-
-  // Buttons: live link if set, otherwise a clear "opens soon" state
-  document.querySelectorAll("a.btn[data-config]").forEach(function (a) {
-    var v = val(a.getAttribute("data-config"));
-    if (v) { a.href = v; a.target = "_blank"; a.rel = "noopener"; return; }
-    a.classList.add("is-pending");
-    a.removeAttribute("href");
-    a.setAttribute("aria-disabled", "true");
-    a.textContent = a.getAttribute("data-pending") || "Opens soon";
-  });
-
-  // Contact list: hide anything without a link
-  document.querySelectorAll("li[data-config]").forEach(function (li) {
-    var key = li.getAttribute("data-config");
-    var v = val(key);
-    if (!v) { li.hidden = true; return; }
-    var a = li.querySelector("a");
-    a.href = key === "email" ? "mailto:" + v : v;
-    if (key !== "email") { a.target = "_blank"; a.rel = "noopener"; }
-  });
-})();
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>

@@ -1,11 +1,21 @@
 # ERA Academy website
 
-Static one-page site for ERA Academy. No build step.
+Static website for ERA Academy. No build step.
 
-## Edit your links
-Open `index.html` and fill in the `ERA_CONFIG` block near the top (sign-up form, WhatsApp, email, social links). Empty values are hidden or shown as "opens soon".
+## Pages
+- `index.html` Home
+- `about.html` Vision and founders
+- `courses.html` Free and professional courses
 
-## Host on GitHub Pages
-1. Push this folder to a GitHub repository.
-2. Repository Settings, then Pages, then Source: deploy from branch `main`, folder `/ (root)`.
-3. The site appears at `https://<your-username>.github.io/<repo-name>/`.
+## Links and settings
+Edit `site-config.js` (sign-up form, WhatsApp, email, social links, next batch date). Empty values are hidden on every page.
+
+## Founder photos
+Add these files and they appear on the About page automatically:
+- `assets/founders/rehan-tahir.jpg`
+- `assets/founders/baig-muhammad.jpg`
+
+Use square photos, at least 400 x 400 pixels. Until a photo is added, the page shows the founder's initials.
+
+## Hosting
+GitHub Pages: Settings, Pages, deploy from branch `main`, folder `/ (root)`.
