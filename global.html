@@ -15,15 +15,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script src="site-config.js"></script>
+<script src="assets/translate.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar" id="langbar" translate="no" hidden>
+  <div class="wrap">
+    <label class="lang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.6"/></svg>
+      <select id="lang-select" aria-label="Language / Idioma / Sprache / 言語"></select>
+    </label>
+  </div>
+</div>
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="ERA Academy home">
       <img src="assets/era-logo-600.png" alt="" width="48" height="48">
-      <span>ERA Academy</span>
+      <span translate="no">ERA Academy</span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Home</a>
@@ -114,7 +124,7 @@
     </div>
   </section>
 
-  <section class="join on-light" data-any="signupUrl,whatsappNumber,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
+  <section class="join on-light" data-any="signupUrl,whatsappNumber,email,instagramUrl,facebookUrl,linkedinUrl" aria-labelledby="join-title">
     <div class="wrap join-grid two">
       <div>
         <h2 id="join-title" class="h2">Ready to enrol?</h2>
@@ -129,10 +139,11 @@
         </div>
         <ul class="contact">
           <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
-          <li data-config="phone">Call <a href="#" data-fill></a></li>
+          <li data-config="phone">Call <a href="#" data-fill translate="no" dir="ltr"></a></li>
           <li data-config="email"><a href="#">Email us</a></li>
           <li data-config="instagramUrl"><a href="#">Instagram</a></li>
           <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+          <li data-config="linkedinUrl"><a href="#">LinkedIn</a></li>
         </ul>
       </div>
     </div>
@@ -144,7 +155,7 @@
     <div class="foot">
       <div>
         <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="120" height="120">
-        <p><strong>ERA Academy</strong></p>
+        <p><strong translate="no">ERA Academy</strong></p>
         <p>Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
       </div>
       <div>
@@ -162,14 +173,16 @@
         <h2>Contact</h2>
         <ul>
           <li data-config="whatsappUrl"><a href="#">WhatsApp</a></li>
-          <li data-config="phone"><a href="#" data-fill></a></li>
-          <li data-config="email"><a href="#">Email</a></li>
+          <li data-config="phone"><a href="#" data-fill translate="no" dir="ltr"></a></li>
+          <li data-config="email"><a href="#" data-fill translate="no" dir="ltr"></a></li>
           <li data-config="instagramUrl"><a href="#">Instagram</a></li>
           <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+          <li data-config="linkedinUrl"><a href="#">LinkedIn</a></li>
         </ul>
       </div>
     </div>
     <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
+    <p class="fine-2">This site can be translated automatically with Google Translate. Automatic translations may contain mistakes, and the English text is the reference.</p>
   </div>
 </footer>
 
