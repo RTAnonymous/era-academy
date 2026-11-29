@@ -145,6 +145,34 @@
     showBanner(code);   // ask first; nothing is sent to Google yet
   }
 
+  var FAIL = {
+    es: "La traducción no está disponible ahora. Se muestra el inglés.",
+    de: "Die Übersetzung ist gerade nicht verfügbar. Es wird Englisch angezeigt.",
+    it: "La traduzione non è disponibile al momento. Viene mostrato l'inglese.",
+    ja: "現在、翻訳を利用できません。英語で表示しています。",
+    fr: "La traduction n'est pas disponible pour le moment. L'anglais est affiché.",
+    pt: "A tradução não está disponível agora. Exibindo em inglês.",
+    ar: "الترجمة غير متاحة حاليًا. يتم عرض الصفحة بالإنجليزية.",
+    nl: "Vertalen is nu niet beschikbaar. Engels wordt getoond.",
+    ko: "지금은 번역을 사용할 수 없습니다. 영어로 표시합니다.",
+    "zh-CN": "翻译暂时不可用，当前显示英文。",
+    ur: "ترجمہ اس وقت دستیاب نہیں۔ انگریزی دکھائی جا رہی ہے۔"
+  };
+  function failNotice() {
+    if (document.getElementById("translate-fail")) return;
+    var d = document.createElement("div");
+    d.id = "translate-fail"; d.className = "consent"; d.setAttribute("role", "status");
+    d.setAttribute("translate", "no"); d.setAttribute("lang", saved);
+    d.setAttribute("dir", RTL[saved] ? "rtl" : "ltr");
+    var p = document.createElement("p"); p.textContent = FAIL[saved] || FAIL.es;
+    d.appendChild(p);
+    document.body.appendChild(d);
+    setTimeout(function () { d.remove(); }, 9000);
+  }
+  function isTranslated() {
+    return /translated-(ltr|rtl)/.test(document.documentElement.className);
+  }
+
   function loadGoogle() {
     var holder = document.getElementById("google_translate_element");
     if (!holder) {
@@ -158,10 +186,23 @@
         { pageLanguage: "en", includedLanguages: list.join(","), autoDisplay: false },
         "google_translate_element"
       );
+      // The cookie alone is not always enough. Drive Google's own language box as well.
+      var tries = 0;
+      var timer = setInterval(function () {
+        tries++;
+        if (isTranslated()) { clearInterval(timer); return; }
+        var combo = document.querySelector("select.goog-te-combo");
+        if (combo && combo.value !== saved) {
+          combo.value = saved;
+          combo.dispatchEvent(new Event("change"));
+        }
+        if (tries >= 20) { clearInterval(timer); if (!isTranslated()) failNotice(); }
+      }, 500);
     };
     var s = document.createElement("script");
     s.src = "https://translate.google.com/translate_a/element.js?cb=eraTranslateInit";
     s.async = true;
+    s.onerror = failNotice;
     document.head.appendChild(s);
   }
 

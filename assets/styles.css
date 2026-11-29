@@ -318,7 +318,7 @@ section + section { border-top: 1px solid var(--line); }
 
 /* Automatic translation (Google Translate) housekeeping */
 #google_translate_element { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.goog-te-banner-frame, iframe.skiptranslate { display: none !important; }
+.goog-te-banner-frame { display: none !important; }
 body { top: 0 !important; }
 #goog-gt-tt, .goog-tooltip, .goog-tooltip:hover { display: none !important; }
 .goog-text-highlight { background: none !important; box-shadow: none !important; }
@@ -342,3 +342,4 @@ html.translated-rtl { direction: rtl; }
 .prose h2 { font-size: 1.7rem; font-weight: 600; color: var(--navy); margin: 2rem 0 .4rem; }
 .prose h2:first-child { margin-top: 0; }
 .prose ul { padding-inline-start: 1.2rem; }
+.channel { margin: 0 0 1.4rem; }

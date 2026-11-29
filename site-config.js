@@ -12,6 +12,7 @@ window.ERA_CONFIG = {
   phone: "+92 335 2066813",
 
   email: "eraacademyofficial@gmail.com",
+  whatsappChannelUrl: "https://whatsapp.com/channel/0029VbEcE2v9mrGcllHhcY3Q",   // public channel for updates
   instagramUrl: "https://www.instagram.com/era_academy.official",
   facebookUrl: "https://www.facebook.com/share/19oMfjeQW3/",
   linkedinUrl: "https://www.linkedin.com/company/era-academy-official/",
