@@ -19,7 +19,6 @@ window.ERA_CONFIG = {
   signupUrl: "",      // optional: a sign-up form link. If empty, "Enrol" buttons open WhatsApp.
   volunteerUrl: "",   // optional: a form for people who want to teach or mentor
 
-  enrolmentDate: "8 January 2027",   // shown on the home page. Leave "" to hide it.
 
   /*
     LANGUAGES in the language menu (top corner of every page).

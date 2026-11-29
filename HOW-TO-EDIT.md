@@ -7,7 +7,7 @@ You do not need to touch any page. Three small files hold everything that change
 | Events, sessions and competitions | `data/events.js` |
 | Class timings for each course | `data/schedule.js` |
 | Jobs on the Careers page | `data/jobs.js` |
-| Phone, WhatsApp, email, social links, enrolment date, language list | `site-config.js` |
+| Phone, WhatsApp, email, social links, language list | `site-config.js` |
 
 ## Edit a file on GitHub (no tools needed)
 1. Open your repository on github.com and click the file, for example `data/events.js`.

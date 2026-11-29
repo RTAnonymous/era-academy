@@ -1,3 +1,12 @@
+/* Fonts are hosted on this site (no request to Google). Cormorant Garamond and Atkinson Hyperlegible, SIL Open Font License 1.1. */
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-display: swap; src: url("fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/cormorant-garamond-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
 :root {
   --navy: #0b2a4a;
   --navy-deep: #071c33;
@@ -315,3 +324,21 @@ body { top: 0 !important; }
 .goog-text-highlight { background: none !important; box-shadow: none !important; }
 html.translated-rtl { direction: rtl; }
 .fine-2 { margin: .7rem 0 0; font-size: .85rem; color: #9db8cf; max-width: 60rem; }
+
+/* Translation consent notice */
+.consent {
+  position: fixed; inset-inline: 1rem; bottom: 5rem; z-index: 60; max-width: 44rem; margin-inline: auto;
+  background: var(--navy-deep); color: #fff; border: 1px solid var(--gold); border-radius: 10px;
+  padding: 1rem 1.1rem; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+.consent p { margin: 0 0 .8rem; font-size: 1rem; line-height: 1.5; }
+.consent a { color: var(--gold-light); }
+.consent-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.consent .btn { cursor: pointer; padding: .55rem 1.1rem; }
+.consent .btn-ghost { color: #fff; border-color: rgba(255,255,255,.5); background: transparent; }
+
+/* Plain text pages */
+.prose { max-width: 44rem; }
+.prose h2 { font-size: 1.7rem; font-weight: 600; color: var(--navy); margin: 2rem 0 .4rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose ul { padding-inline-start: 1.2rem; }

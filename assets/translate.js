@@ -1,9 +1,14 @@
 /*
-  Language menu and automatic translation.
+  Language menu and automatic translation, with consent.
 
-  - On a visitor's first visit, their browser language is applied automatically.
-  - The language menu (top corner) lets them change it at any time. Their choice is remembered.
-  - Translation is done by Google Translate, which is loaded only when a language other than English is active.
+  - A visitor whose browser language is on our list is ASKED, in their own language, whether they want
+    the site translated. Nothing is sent to Google, and no Google script is loaded, until they say yes.
+  - Translation is done by Google Translate, which receives the page text and the visitor's IP address.
+  - "Keep English" is remembered. Choosing English in the menu withdraws consent.
+  - Cookies set by this site (all functional, no tracking):
+      era_lang    the language the visitor chose
+      era_consent set only after the visitor agrees to Google Translate
+      googtrans   read by Google Translate; set only after consent
   - Edit the list of languages in site-config.js.
 */
 (function () {
@@ -12,7 +17,21 @@
     es: "Español", de: "Deutsch", it: "Italiano", ja: "日本語", fr: "Français", pt: "Português",
     ar: "العربية", nl: "Nederlands", ko: "한국어", "zh-CN": "中文（简体）", ur: "اردو"
   };
-  var list = (cfg.languages || []).filter(function (c) { return LABELS[c]; });
+  var TEXT = {
+    es: ["¿Traducir este sitio al español? Para ello usamos Google Translate, que recibe el texto de la página y su dirección IP.", "Traducir", "Mantener inglés", "Privacidad"],
+    de: ["Diese Website ins Deutsche übersetzen? Dafür nutzen wir Google Translate; Google erhält dabei den Seitentext und Ihre IP-Adresse.", "Übersetzen", "Englisch beibehalten", "Datenschutz"],
+    it: ["Tradurre questo sito in italiano? Usiamo Google Translate, che riceve il testo della pagina e il tuo indirizzo IP.", "Traduci", "Resta in inglese", "Privacy"],
+    ja: ["このサイトを日本語に翻訳しますか？翻訳にはGoogle翻訳を使用し、ページのテキストとIPアドレスがGoogleに送信されます。", "翻訳する", "英語のままにする", "プライバシー"],
+    fr: ["Traduire ce site en français ? Nous utilisons Google Translate, qui reçoit le texte de la page et votre adresse IP.", "Traduire", "Garder l'anglais", "Confidentialité"],
+    pt: ["Traduzir este site para português? Usamos o Google Tradutor, que recebe o texto da página e o seu endereço IP.", "Traduzir", "Manter em inglês", "Privacidade"],
+    ar: ["هل تريد ترجمة هذا الموقع إلى العربية؟ نستخدم لذلك Google Translate، الذي يتلقى نص الصفحة وعنوان IP الخاص بك.", "ترجمة", "البقاء بالإنجليزية", "الخصوصية"],
+    nl: ["Deze site vertalen naar het Nederlands? Hiervoor gebruiken we Google Translate, dat de paginatekst en je IP-adres ontvangt.", "Vertalen", "Engels houden", "Privacy"],
+    ko: ["이 사이트를 한국어로 번역할까요? 번역에는 Google 번역을 사용하며, Google이 페이지 텍스트와 IP 주소를 받습니다.", "번역", "영어 유지", "개인정보"],
+    "zh-CN": ["要将本网站翻译成中文吗？我们使用谷歌翻译，谷歌会收到页面文字和您的 IP 地址。", "翻译", "保持英文", "隐私"],
+    ur: ["کیا اس سائٹ کا اردو میں ترجمہ کریں؟ اس کے لیے ہم Google Translate استعمال کرتے ہیں، جو صفحے کا متن اور آپ کا IP ایڈریس وصول کرتا ہے۔", "ترجمہ کریں", "انگریزی رہنے دیں", "رازداری"]
+  };
+  var RTL = { ar: 1, ur: 1 };
+  var list = (cfg.languages || []).filter(function (c) { return LABELS[c] && TEXT[c]; });
   if (!list.length) return;
 
   function getCookie(name) {
@@ -51,27 +70,79 @@
     return "en";
   }
 
-  var current = getCookie("era_lang");
+  var saved = getCookie("era_lang");
+  var consent = getCookie("era_consent") === "1";
+  if (saved && saved !== "en" && list.indexOf(saved) === -1) saved = "en";
 
-  if (!current) {
-    var guess = detect();
-    if (guess !== "en") {
-      setCookie("era_lang", guess);
-      setCookie("googtrans", "/en/" + guess);
-      // Reload once so the translation applies before the page is shown. Only if the cookie was saved.
-      if (getCookie("era_lang") === guess) { location.reload(); return; }
-    }
-    current = "en";
+  // Without consent, no translation: remove any leftover Google cookie.
+  var translating = saved && saved !== "en" && consent;
+  if (translating) setCookie("googtrans", "/en/" + saved);
+  else clearCookie("googtrans");
+  var current = translating ? saved : "en";
+
+  // What to offer: a saved language that lost its consent, or the browser language on a first visit
+  var offer = "";
+  if (!translating) {
+    if (saved && saved !== "en") offer = saved;
+    else if (!saved) { var g = detect(); if (g !== "en") offer = g; }
   }
-  if (current !== "en" && list.indexOf(current) === -1) current = "en";
 
-  if (current === "en") clearCookie("googtrans");
-  else setCookie("googtrans", "/en/" + current);
+  function accept(code) {
+    setCookie("era_consent", "1");
+    setCookie("era_lang", code);
+    setCookie("googtrans", "/en/" + code);
+    location.reload();
+  }
+  function useEnglish() {
+    setCookie("era_lang", "en");
+    clearCookie("era_consent");
+    clearCookie("googtrans");
+    location.reload();
+  }
+  function keepEnglish() {
+    setCookie("era_lang", "en");
+    clearCookie("era_consent");
+    clearCookie("googtrans");
+    var b = document.getElementById("consent-banner");
+    if (b) b.remove();
+    var sel = document.getElementById("lang-select");
+    if (sel) sel.value = "en";
+  }
+
+  function showBanner(code) {
+    var old = document.getElementById("consent-banner");
+    if (old) old.remove();
+    var t = TEXT[code];
+    var b = document.createElement("div");
+    b.id = "consent-banner";
+    b.className = "consent";
+    b.setAttribute("role", "region");
+    b.setAttribute("aria-label", "Translation / " + LABELS[code]);
+    b.setAttribute("translate", "no");
+    b.setAttribute("lang", code);
+    b.setAttribute("dir", RTL[code] ? "rtl" : "ltr");
+    var p = document.createElement("p");
+    p.textContent = t[0] + " ";
+    var a = document.createElement("a");
+    a.href = "privacy.html"; a.textContent = t[3];
+    p.appendChild(a);
+    var yes = document.createElement("button");
+    yes.type = "button"; yes.className = "btn btn-gold"; yes.textContent = t[1];
+    yes.addEventListener("click", function () { accept(code); });
+    var no = document.createElement("button");
+    no.type = "button"; no.className = "btn btn-ghost"; no.textContent = t[2];
+    no.addEventListener("click", keepEnglish);
+    var row = document.createElement("div");
+    row.className = "consent-actions";
+    row.appendChild(yes); row.appendChild(no);
+    b.appendChild(p); b.appendChild(row);
+    document.body.appendChild(b);
+  }
 
   function choose(code) {
-    setCookie("era_lang", code);
-    if (code === "en") clearCookie("googtrans"); else setCookie("googtrans", "/en/" + code);
-    location.reload();
+    if (code === "en") { useEnglish(); return; }
+    if (consent) { setCookie("era_lang", code); setCookie("googtrans", "/en/" + code); location.reload(); return; }
+    showBanner(code);   // ask first; nothing is sent to Google yet
   }
 
   function loadGoogle() {
@@ -110,7 +181,8 @@
       sel.addEventListener("change", function () { choose(sel.value); });
       bar.hidden = false;
     }
-    if (current !== "en") loadGoogle();
+    if (translating) loadGoogle();
+    else if (offer) showBanner(offer);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
