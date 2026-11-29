@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers | ERA Academy</title>
+<meta name="description" content="Jobs and internships for ERA Academy learners, from the academy and the wider market, updated every week.">
+<meta property="og:title" content="Careers | ERA Academy">
+<meta property="og:description" content="Jobs and internships for ERA Academy learners, from the academy and the wider market, updated every week.">
+<meta property="og:image" content="assets/era-logo-600.png">
+<meta name="theme-color" content="#071c33">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="site-config.js"></script>
+<script src="data/jobs.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="ERA Academy home">
+      <img src="assets/era-logo-600.png" alt="" width="48" height="48">
+      <span>ERA Academy</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="events.html">Events</a>
+      <a href="careers.html" aria-current="page">Careers</a>
+      <a href="global.html">Global</a>
+      <a class="nav-cta" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Careers</h1>
+      <p class="lead">Jobs and internships for ERA Academy learners, from our own academy and from the wider market. The list is updated every week.</p>
+      <div class="jump">
+        <a href="#jobs">Open jobs</a>
+        <a href="#boards">Where to search</a>
+        <a href="courses.html">Where each course leads</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="jobs" aria-labelledby="jobs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="jobs-title">Open jobs</h2>
+        <p>Check each employer&rsquo;s own page before you apply, and never pay anyone to get a job.</p>
+      </div>
+      <div class="filters" id="job-filters" role="group" aria-label="Filter jobs"></div>
+      <div id="jobs-list" data-empty="No openings are listed right now. New jobs are added every week. In the meantime, search the job boards below, and message us on WhatsApp if you want help choosing where to apply." data-error="The job list could not be loaded. Message us on WhatsApp for current openings."></div>
+      <noscript><p class="empty">Turn on JavaScript to see the job list.</p></noscript>
+    </div>
+  </section>
+
+  <section id="boards" class="statement" aria-labelledby="boards-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="boards-title">Where to search</h2>
+        <p>These sites list jobs and freelance work in technology. We have no control over what they show, so read each posting with care.</p>
+      </div>
+      <ul class="boards">
+        <li><a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">LinkedIn Jobs</a><span>Job listings from employers around the world.</span></li>
+        <li><a href="https://www.indeed.com/" target="_blank" rel="noopener noreferrer">Indeed</a><span>Search jobs by country and city.</span></li>
+        <li><a href="https://www.rozee.pk/" target="_blank" rel="noopener noreferrer">Rozee.pk</a><span>A job board for Pakistan.</span></li>
+        <li><a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork</a><span>Freelance and contract work.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="path-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="path-title">Not sure which path fits you?</h2>
+        <p>Every course page lists the roles that course supports. Our career counselling course helps you choose a direction before you commit months to it.</p>
+      </div>
+      <div class="actions" style="margin-top:0">
+        <a class="btn btn-gold" href="courses.html#paid">See where each course leads</a>
+        <a class="btn btn-ghost dark" href="courses.html#guidance">Career counselling</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="join on-light" data-any="signupUrl,whatsappNumber,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
+    <div class="wrap join-grid two">
+      <div>
+        <h2 id="join-title" class="h2">Need help choosing a path?</h2>
+        <p>Message us and we will point you to the right course and the right next step.</p>
+        <div class="actions"><a class="btn btn-gold" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a></div>
+      </div>
+      <div>
+        <div data-config="volunteerUrl">
+          <h3>Want to teach or mentor?</h3>
+          <p>We welcome students and graduates who have already achieved something in computing and want to help others do the same.</p>
+          <div class="actions"><a class="btn btn-ghost dark" href="#">Volunteer with us</a></div>
+        </div>
+        <ul class="contact">
+          <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
+          <li data-config="phone">Call <a href="#" data-fill></a></li>
+          <li data-config="email"><a href="#">Email us</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="120" height="120">
+        <p><strong>ERA Academy</strong></p>
+        <p>Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="global.html">Global</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li data-config="whatsappUrl"><a href="#">WhatsApp</a></li>
+          <li data-config="phone"><a href="#" data-fill></a></li>
+          <li data-config="email"><a href="#">Email</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-config="whatsappUrl" aria-label="Chat with ERA Academy on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 21.5V18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  <span>WhatsApp</span>
+</a>
+<script src="assets/site.js"></script>
+<script src="assets/dynamic.js"></script>
+</body>
+</html>

@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About ERA Academy | Our vision and founders</title>
 <meta name="description" content="ERA Academy believes technology education should be available to everyone. Read our vision and meet the founders, Rehan Tahir and Baig Muhammad.">
-<meta property="og:title" content="About ERA Academy">
-<meta property="og:description" content="Technology education should not depend on which city you were born in.">
+<meta property="og:title" content="About ERA Academy | Our vision and founders">
+<meta property="og:description" content="ERA Academy believes technology education should be available to everyone. Read our vision and meet the founders, Rehan Tahir and Baig Muhammad.">
 <meta property="og:image" content="assets/era-logo-600.png">
-<meta name="theme-color" content="#0b2a4a">
+<meta name="theme-color" content="#071c33">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script src="site-config.js"></script>
 </head>
@@ -22,14 +22,17 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="ERA Academy home">
-      <img src="assets/era-logo-600.png" alt="" width="46" height="46">
+      <img src="assets/era-logo-600.png" alt="" width="48" height="48">
       <span>ERA Academy</span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="about.html" aria-current="page">About</a>
       <a href="courses.html">Courses</a>
-      <a class="nav-cta" href="#" data-config="signupUrl">Register</a>
+      <a href="events.html">Events</a>
+      <a href="careers.html">Careers</a>
+      <a href="global.html">Global</a>
+      <a class="nav-cta" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a>
     </nav>
   </div>
 </header>
@@ -44,7 +47,7 @@
 
   <section class="statement" aria-labelledby="vision-title">
     <div class="wrap">
-      <h2 id="vision-title" class="h2" style="margin-bottom:1.6rem">Our vision</h2>
+      <div class="section-head"><h2 id="vision-title">Our vision</h2></div>
       <blockquote>Technology education should not depend on which city you were born in.</blockquote>
       <p>We want equal education for everyone, with technology education available to all, and with students who know the opportunities open to them in computer science and related fields.</p>
       <ul class="beliefs">
@@ -71,10 +74,11 @@
         <p>ERA Academy is approved as an academy by the Cisco Networking Academy (Netacad) to teach its courses.</p>
       </div>
       <ul class="offer">
-        <li><strong>Free courses</strong><span>The free Netacad courses, taught free here too.</span></li>
-        <li><strong>Professional courses</strong><span>IT Essentials, CCNA, CCNP and Linux, in live classes with limited seats.</span></li>
+        <li><strong>Free courses</strong><span>Live, instructor-led teaching of Netacad&rsquo;s free courses, at no cost to you.</span></li>
+        <li><strong>Professional courses</strong><span>IT Essentials, CCNA, CCNP, Ethical Hacker and Linux, in live classes with limited seats.</span></li>
         <li><strong>Career counselling</strong><span>Direction on the fields and careers that technology opens up.</span></li>
         <li><strong>IELTS preparation</strong><span>Preparation for the English test many students need for study and work.</span></li>
+        <li><strong>Careers and events</strong><span>Weekly sessions and competitions, and a jobs list for our learners.</span></li>
       </ul>
       <p style="margin-top:1.6rem"><a href="courses.html"><strong>See every course</strong></a></p>
     </div>
@@ -82,13 +86,11 @@
 
   <section class="statement" aria-labelledby="founders-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="founders-title">Our founders</h2>
-      </div>
+      <div class="section-head"><h2 id="founders-title">Our founders</h2></div>
       <div class="founders">
         <article class="founder">
           <div class="avatar" data-initials="RT">
-            <img src="assets/founders/rehan-tahir.jpg" alt="Portrait of Rehan Tahir" width="168" height="168" onerror="this.remove()">
+            <img src="assets/founders/rehan-tahir.jpg" alt="Portrait of Rehan Tahir" width="176" height="176" onerror="this.remove()">
           </div>
           <div>
             <h3>Rehan Tahir</h3>
@@ -101,7 +103,7 @@
         </article>
         <article class="founder">
           <div class="avatar" data-initials="BM">
-            <img src="assets/founders/baig-muhammad.jpg" alt="Portrait of Baig Muhammad" width="168" height="168" onerror="this.remove()">
+            <img src="assets/founders/baig-muhammad.jpg" alt="Portrait of Baig Muhammad" width="176" height="176" onerror="this.remove()">
           </div>
           <div>
             <h3>Baig Muhammad</h3>
@@ -116,21 +118,22 @@
     </div>
   </section>
 
-  <section class="join on-light" data-any="signupUrl,volunteerUrl,whatsappUrl,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
+  <section class="join on-light" data-any="signupUrl,whatsappNumber,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
     <div class="wrap join-grid two">
-      <div data-config="signupUrl">
+      <div>
         <h2 id="join-title" class="h2">Learn with us</h2>
-        <p>Register for the next batch and we will contact you with everything you need to begin.</p>
-        <div class="actions"><a class="btn btn-primary" href="#">Register</a></div>
+        <p>Message us and we will tell you about the next batch.</p>
+        <div class="actions"><a class="btn btn-gold" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a></div>
       </div>
       <div>
         <div data-config="volunteerUrl">
           <h3>Want to teach or mentor?</h3>
           <p>We welcome students and graduates who have already achieved something in computing and want to help others do the same.</p>
-          <div class="actions"><a class="btn btn-ghost" href="#">Volunteer with us</a></div>
+          <div class="actions"><a class="btn btn-ghost dark" href="#">Volunteer with us</a></div>
         </div>
         <ul class="contact">
           <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
+          <li data-config="phone">Call <a href="#" data-fill></a></li>
           <li data-config="email"><a href="#">Email us</a></li>
           <li data-config="instagramUrl"><a href="#">Instagram</a></li>
           <li data-config="facebookUrl"><a href="#">Facebook</a></li>
@@ -141,15 +144,44 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap foot">
-    <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="150" height="150">
-    <div>
-      <p><strong>ERA Academy</strong> &ndash; Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
-      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a></nav>
-      <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="120" height="120">
+        <p><strong>ERA Academy</strong></p>
+        <p>Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="global.html">Global</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li data-config="whatsappUrl"><a href="#">WhatsApp</a></li>
+          <li data-config="phone"><a href="#" data-fill></a></li>
+          <li data-config="email"><a href="#">Email</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+        </ul>
+      </div>
     </div>
+    <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
   </div>
 </footer>
+
+<a class="wa-float" href="#" data-config="whatsappUrl" aria-label="Chat with ERA Academy on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 21.5V18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  <span>WhatsApp</span>
+</a>
 <script src="assets/site.js"></script>
+<script src="assets/dynamic.js"></script>
 </body>
 </html>

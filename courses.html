@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Courses | ERA Academy</title>
-<meta name="description" content="Free and professional technology courses at ERA Academy: networking, cybersecurity, programming, data, IT Essentials, CCNA, CCNP, Linux, career counselling and IELTS preparation.">
+<meta name="description" content="Free and professional technology courses at ERA Academy: networking, cybersecurity, programming, data, IT Essentials, CCNA, CCNP, Ethical Hacker, Linux, career counselling and IELTS preparation, with the careers each leads to.">
 <meta property="og:title" content="Courses | ERA Academy">
-<meta property="og:description" content="Free and professional technology courses, taught live online.">
+<meta property="og:description" content="Free and professional technology courses at ERA Academy: networking, cybersecurity, programming, data, IT Essentials, CCNA, CCNP, Ethical Hacker, Linux, career counselling and IELTS preparation, with the careers each leads to.">
 <meta property="og:image" content="assets/era-logo-600.png">
-<meta name="theme-color" content="#0b2a4a">
+<meta name="theme-color" content="#071c33">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script src="site-config.js"></script>
+<script src="data/schedule.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,14 +23,17 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="ERA Academy home">
-      <img src="assets/era-logo-600.png" alt="" width="46" height="46">
+      <img src="assets/era-logo-600.png" alt="" width="48" height="48">
       <span>ERA Academy</span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="courses.html" aria-current="page">Courses</a>
-      <a class="nav-cta" href="#" data-config="signupUrl">Register</a>
+      <a href="events.html">Events</a>
+      <a href="careers.html">Careers</a>
+      <a href="global.html">Global</a>
+      <a class="nav-cta" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a>
     </nav>
   </div>
 </header>
@@ -40,6 +44,7 @@
       <h1>Courses</h1>
       <p class="lead">Start with a free course, then move on to professional courses. Every course follows the Cisco Networking Academy curriculum and is taught live online.</p>
       <div class="jump">
+        <a href="#timings">Class timings</a>
         <a href="#free">Free courses</a>
         <a href="#paid">Professional courses</a>
         <a href="#guidance">Career and English</a>
@@ -47,48 +52,57 @@
     </div>
   </div>
 
+  <section id="timings" aria-labelledby="timings-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="timings-title">Class timings</h2>
+        <p>Times are shown in Pakistan time and in your own time zone.</p>
+      </div>
+      <p class="format-line">Classes run on Saturday and Sunday. Free courses meet for 2-hour sessions, and professional courses meet for 2 to 3 hours.</p>
+      <div id="timetable" data-empty="Class timings for each batch are shared when you enrol. Message us on WhatsApp for the current timetable." data-error="The timetable could not be loaded. Message us on WhatsApp for the current timetable."></div>
+      <noscript><p class="empty">Turn on JavaScript to see the timetable, or message us on WhatsApp.</p></noscript>
+      <div class="actions"><a class="btn btn-ghost dark" href="#" data-config="whatsappUrl">Ask about timings on WhatsApp</a></div>
+    </div>
+  </section>
+
   <section id="free" aria-labelledby="free-title">
     <div class="wrap">
       <div class="section-head">
         <h2 id="free-title">Free courses</h2>
-        <p>Every free Netacad course is free with us too. Hours are Netacad&rsquo;s estimates for completing the course.</p>
+        <p>Instructor-led teaching like this is usually sold for a fee. At ERA Academy we teach these Netacad courses live, at no cost to you. Hours are Netacad&rsquo;s estimates for completing each course.</p>
       </div>
       <ul class="courses">
         <li class="course">
           <div><h3>Getting Started with Cisco Packet Tracer</h3><p class="meta">Beginner, 2 hours</p></div>
-          <div><p>Get familiar with the Packet Tracer simulation environment and install the latest version. This is the tool you use to build and test virtual networks.</p></div>
+          <div><p>Get familiar with the Packet Tracer simulation environment and install the latest version. This is the tool you use to build and test virtual networks.</p><p class="leads"><strong>What it helps you with:</strong> Practise networking without buying equipment. It prepares you for the hands-on labs in Networking Basics and CCNA.</p></div>
         </li>
         <li class="course">
           <div><h3>Introduction to Cybersecurity</h3><p class="meta">Beginner, 6 hours</p></div>
-          <div><p>Explore cyber trends and threats, and learn how personal and company data is protected. A first look at cybersecurity as a career.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+          <div><p>Explore cyber trends and threats, and learn how personal and company data is protected. A first look at cybersecurity as a career.</p><p class="leads"><strong>What it helps you with:</strong> Understand the threats behind the headlines and how people and companies defend against them. It is a first step toward cybersecurity careers, and Netacad lists junior cybersecurity analyst among its career paths.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
         <li class="course">
           <div><h3>Introduction to Modern AI</h3><p class="meta">Beginner, 6 hours</p></div>
-          <div><p>Use AI in daily life, write effective prompts for chatbots, and see how computer vision and machine translation work.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+          <div><p>Use AI in daily life, write effective prompts for chatbots, and see how computer vision and machine translation work.</p><p class="leads"><strong>What it helps you with:</strong> Use AI tools well in daily life and at work, and understand how they function behind the scenes. A useful skill in almost any career.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
         <li class="course">
           <div><h3>Introduction to Data Science</h3><p class="meta">Beginner, 6 hours</p></div>
-          <div><p>See how data is changing the world, with the basics of data science, analytics and data engineering.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+          <div><p>See how data is changing the world, with the basics of data science, analytics and data engineering.</p><p class="leads"><strong>What it helps you with:</strong> Find out what data scientists, analysts and engineers do, so you can decide whether data is the field for you. Netacad says data science is opening up exciting new jobs.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
         <li class="course">
           <div><h3>Introduction to IoT and Digital Transformation</h3><p class="meta">Beginner, 6 hours</p></div>
-          <div><p>Learn how the Internet of Things, data analytics, AI and security drive digital transformation.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+          <div><p>Learn how the Internet of Things, data analytics, AI and security drive digital transformation.</p><p class="leads"><strong>What it helps you with:</strong> See how connected devices and data are changing industries, and where new jobs are coming from. Netacad says IoT is opening up exciting new jobs.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
         <li class="course">
           <div><h3>Networking Basics</h3><p class="meta">Beginner, 22 hours</p></div>
-          <div><p>Networking foundations: how networks operate, the devices, media and protocols involved, and basic configuration.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+          <div><p>Networking foundations: how networks operate, the devices, media and protocols involved, and basic configuration.</p><p class="leads"><strong>What it helps you with:</strong> Build the foundation that IT, networking and cybersecurity careers rest on. Netacad lists network technician among its career paths, and this course is a solid base before CCNA.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
         <li class="course">
           <div><h3>Python Essentials 1</h3><p class="meta">Beginner, 30 hours</p></div>
-          <div><p>Programming fundamentals in Python: data types, control flow and functions.</p><p class="cred">Earns a Netacad digital badge. Aligned to the PCEP certification from the Python Institute.</p></div>
+          <div><p>Programming fundamentals in Python: data types, control flow and functions.</p><p class="leads"><strong>What it helps you with:</strong> Write your first programs. Programming is the base for software development, and it is widely used in automation, data and security work.</p><p class="cred">Earns a Netacad digital badge. Aligned to the PCEP certification from the Python Institute.</p></div>
         </li>
         <li class="course">
           <div><h3>Data Analytics Essentials</h3><p class="meta">Beginner, 30 hours</p></div>
-          <div><p>The essential tools of analytics: Excel, SQL and Tableau, used to build a portfolio of analysis work.</p><p class="cred">Earns a Netacad digital badge.</p></div>
-        </li>
-        <li class="course">
-          <div><h3>Ethical Hacker</h3><p class="meta">Intermediate, 70 hours</p></div>
-          <div><p>Offensive security: assess vulnerabilities, test systems and mitigate threats before criminals find them.</p><p class="cred">Earns the Cisco Certificate in Ethical Hacking and a Netacad digital badge.</p></div>
+          <div><p>The essential tools of analytics: Excel, SQL and Tableau, used to build a portfolio of analysis work.</p><p class="leads"><strong>What it helps you with:</strong> Learn the tools behind entry-level data analysis. A starting point toward junior data analyst work.</p><p class="cred">Earns a Netacad digital badge.</p></div>
         </li>
       </ul>
     </div>
@@ -102,65 +116,78 @@
       </div>
 
       <div class="course-group">
-        <h3>IT Essentials</h3>
+        <h3>IT support</h3>
         <ul class="courses">
-          <li class="course">
-            <div><h4>IT Essentials</h4><p class="meta">Intermediate, 70 hours</p></div>
-            <div><p>Install, configure and troubleshoot computers and software. The course supports preparation for the CompTIA A+ certification.</p><p class="cred">Earns a Netacad digital badge.</p></div>
-          </li>
+        <li class="course">
+          <div><h4>IT Essentials</h4><p class="meta">Intermediate, 70 hours</p></div>
+          <div><p>Install, configure and troubleshoot computers and software. The course supports preparation for the CompTIA A+ certification.</p><p class="leads"><strong>Where it leads:</strong> Help desk technician, IT specialist, Tier II IT support technician, field service technician and technical support specialist. These are the roles CompTIA names for its A+ certification, which this course supports.</p><p class="cred">Earns a Netacad digital badge.</p></div>
+        </li>
+        </ul>
+      </div>
+
+      <div class="course-group">
+        <h3>Cybersecurity</h3>
+        <ul class="courses">
+        <li class="course">
+          <div><h4>Ethical Hacker</h4><p class="meta">Intermediate, 70 hours</p></div>
+          <div><p>Offensive security: assess vulnerabilities, test systems and mitigate threats before criminals find them.</p><p class="leads"><strong>Where it leads:</strong> Penetration tester, SOC analyst and security engineer. These are the roles Cisco names for its Certificate in Ethical Hacking.</p><p class="cred">Earns the Cisco Certificate in Ethical Hacking and a Netacad digital badge.</p></div>
+        </li>
         </ul>
       </div>
 
       <div class="course-group">
         <h3>CCNA</h3>
         <p>The three courses of the Cisco Certified Network Associate path.</p>
+        <p class="leads"><strong>Where the CCNA leads:</strong> network administrator and network engineer roles. Cisco describes network administrators as the IT professionals who keep an organisation&rsquo;s networks running.</p>
         <ul class="courses">
-          <li class="course">
-            <div><h4>CCNA: Introduction to Networks</h4><p class="meta">Associate, 70 hours</p></div>
-            <div><p>Network architecture, IP addressing, Ethernet, and basic router and switch configuration.</p></div>
-          </li>
-          <li class="course">
-            <div><h4>CCNA: Switching, Routing and Wireless Essentials</h4><p class="meta">Associate, 70 hours</p></div>
-            <div><p>Switching, routing, wireless LANs and LAN security.</p></div>
-          </li>
-          <li class="course">
-            <div><h4>CCNA: Enterprise Networking, Security and Automation</h4><p class="meta">Associate, 70 hours</p></div>
-            <div><p>Enterprise network architecture, security and programmable networks.</p></div>
-          </li>
+        <li class="course">
+          <div><h4>CCNA: Introduction to Networks</h4><p class="meta">Associate, 70 hours</p></div>
+          <div><p>Network architecture, IP addressing, Ethernet, and basic router and switch configuration.</p></div>
+        </li>
+        <li class="course">
+          <div><h4>CCNA: Switching, Routing and Wireless Essentials</h4><p class="meta">Associate, 70 hours</p></div>
+          <div><p>Switching, routing, wireless LANs and LAN security.</p></div>
+        </li>
+        <li class="course">
+          <div><h4>CCNA: Enterprise Networking, Security and Automation</h4><p class="meta">Associate, 70 hours</p></div>
+          <div><p>Enterprise network architecture, security and programmable networks.</p></div>
+        </li>
         </ul>
       </div>
 
       <div class="course-group">
         <h3>CCNP</h3>
         <p>Courses of the Cisco Certified Network Professional Enterprise path.</p>
+        <p class="leads"><strong>Where CCNP Enterprise leads:</strong> Cisco&rsquo;s own learner profiles show CCNP Enterprise holders working as network engineers, senior network engineers and systems engineers.</p>
         <ul class="courses">
-          <li class="course">
-            <div><h4>CCNP Enterprise: Core Networking (ENCOR)</h4><p class="meta">70 hours</p></div>
-            <div><p>Large-scale switching, routing, wireless and security.</p></div>
-          </li>
-          <li class="course">
-            <div><h4>CCNP Enterprise: Advanced Routing (ENARSI)</h4><p class="meta">70 hours</p></div>
-            <div><p>Advanced routing with OSPF, EIGRP and BGP, plus VPNs and infrastructure security.</p></div>
-          </li>
+        <li class="course">
+          <div><h4>CCNP Enterprise: Core Networking (ENCOR)</h4><p class="meta">70 hours</p></div>
+          <div><p>Large-scale switching, routing, wireless and security.</p></div>
+        </li>
+        <li class="course">
+          <div><h4>CCNP Enterprise: Advanced Routing (ENARSI)</h4><p class="meta">70 hours</p></div>
+          <div><p>Advanced routing with OSPF, EIGRP and BGP, plus VPNs and infrastructure security.</p></div>
+        </li>
         </ul>
       </div>
 
       <div class="course-group">
         <h3>Linux</h3>
         <p>Courses aligned to the Linux Professional Institute (LPI) certifications.</p>
+        <p class="leads"><strong>Where Linux leads:</strong> according to the Linux Professional Institute, Linux skills are used in IT support, network operations, cloud administration, DevOps, networking and security roles. LPIC-1 is the next step toward Linux administrator work.</p>
         <ul class="courses">
-          <li class="course">
-            <div><h4>Linux Essentials</h4><p class="meta">Intermediate, 70 hours</p></div>
-            <div><p>Work confidently at the Linux command line and with virtual machines. Aligned to LPI Linux Essentials.</p></div>
-          </li>
-          <li class="course">
-            <div><h4>Linux 1</h4><p class="meta">Associate, 70 hours</p></div>
-            <div><p>System administration and Linux networking. Aligned to LPIC-1 Exam 101.</p></div>
-          </li>
-          <li class="course">
-            <div><h4>Linux 2</h4><p class="meta">Associate, 70 hours</p></div>
-            <div><p>Shell scripting, system services, networking and security. Aligned to LPIC-1 Exam 102.</p></div>
-          </li>
+        <li class="course">
+          <div><h4>Linux Essentials</h4><p class="meta">Intermediate, 70 hours</p></div>
+          <div><p>Work confidently at the Linux command line and with virtual machines. Aligned to LPI Linux Essentials.</p></div>
+        </li>
+        <li class="course">
+          <div><h4>Linux 1</h4><p class="meta">Associate, 70 hours</p></div>
+          <div><p>System administration and Linux networking. Aligned to LPIC-1 Exam 101.</p></div>
+        </li>
+        <li class="course">
+          <div><h4>Linux 2</h4><p class="meta">Associate, 70 hours</p></div>
+          <div><p>Shell scripting, system services, networking and security. Aligned to LPIC-1 Exam 102.</p></div>
+        </li>
         </ul>
       </div>
     </div>
@@ -174,45 +201,88 @@
       </div>
       <ul class="courses">
         <li class="course">
-          <div><h3>Career counselling</h3></div>
-          <div><p>Learn which fields exist in computer science and related areas, what each one involves, and which direction fits you, including fields that are mostly overlooked.</p></div>
+          <div><h3>Career counselling</h3><p class="meta"></p></div>
+          <div><p>Learn which fields exist in computer science and related areas, what each one involves, and which direction fits you, including fields that are mostly overlooked.</p><p class="leads"><strong>What it helps you with:</strong> Choose a direction before you spend months on the wrong course.</p></div>
         </li>
         <li class="course">
-          <div><h3>IELTS preparation</h3></div>
-          <div><p>Preparation for the IELTS English test, covering its four parts: listening, reading, writing and speaking.</p></div>
+          <div><h3>IELTS preparation</h3><p class="meta"></p></div>
+          <div><p>Preparation for the IELTS English test, covering its four parts: listening, reading, writing and speaking.</p><p class="leads"><strong>What it helps you with:</strong> Many universities and employers ask for an English test score, and IELTS is one of the tests they accept.</p></div>
         </li>
       </ul>
-      <p class="note">Course content, hours and certifications follow Cisco Networking Academy&rsquo;s published course information and may be updated by Netacad. Classes run live online on weekends, and sessions are recorded for the batch. <a href="index.html#how">See how classes work.</a></p>
+      <p class="note">Roles show where these skills are used. They are not job guarantees: hiring depends on your experience, your location and the employer. Career information comes from
+        <a href="https://www.comptia.org/en-us/blog/5-jobs-you-could-get-with-comptia-a/" target="_blank" rel="noopener noreferrer">CompTIA</a>,
+        <a href="https://www.cisco.com/c/en/us/training-events/training-certifications/tech-roles/network-administrator.html" target="_blank" rel="noopener noreferrer">Cisco (network administrator)</a>,
+        <a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/ethical-hacker/faq.html" target="_blank" rel="noopener noreferrer">Cisco (ethical hacking)</a>,
+        <a href="https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html" target="_blank" rel="noopener noreferrer">Cisco Networking Academy</a> and the
+        <a href="https://www.lpi.org/our-certifications/linux-essentials/" target="_blank" rel="noopener noreferrer">Linux Professional Institute</a>.
+        Course content and hours follow Netacad&rsquo;s published information and may be updated by Netacad.</p>
     </div>
   </section>
 
-  <section class="join on-light" data-any="signupUrl,whatsappUrl,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
+  <section class="join on-light" data-any="signupUrl,whatsappNumber,email,instagramUrl,facebookUrl" aria-labelledby="join-title">
     <div class="wrap join-grid two">
-      <div data-config="signupUrl">
-        <h2 id="join-title" class="h2">Pick a course and register</h2>
+      <div>
+        <h2 id="join-title" class="h2">Pick a course and enrol</h2>
         <p>Tell us which course you want. We will contact you with everything you need to begin.</p>
-        <div class="actions"><a class="btn btn-primary" href="#">Register</a></div>
+        <div class="actions"><a class="btn btn-gold" href="#" data-config="signupUrl|whatsappUrl">Enrol now</a></div>
       </div>
-      <ul class="contact">
-        <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
-        <li data-config="email"><a href="#">Email us</a></li>
-        <li data-config="instagramUrl"><a href="#">Instagram</a></li>
-        <li data-config="facebookUrl"><a href="#">Facebook</a></li>
-      </ul>
+      <div>
+        <div data-config="volunteerUrl">
+          <h3>Want to teach or mentor?</h3>
+          <p>We welcome students and graduates who have already achieved something in computing and want to help others do the same.</p>
+          <div class="actions"><a class="btn btn-ghost dark" href="#">Volunteer with us</a></div>
+        </div>
+        <ul class="contact">
+          <li data-config="whatsappUrl"><a href="#">Message us on WhatsApp</a></li>
+          <li data-config="phone">Call <a href="#" data-fill></a></li>
+          <li data-config="email"><a href="#">Email us</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap foot">
-    <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="150" height="150">
-    <div>
-      <p><strong>ERA Academy</strong> &ndash; Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
-      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a></nav>
-      <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/era-logo-600.png" alt="ERA Academy seal: Educational Revolutionary Academy, It's the ERA of Computing" width="120" height="120">
+        <p><strong>ERA Academy</strong></p>
+        <p>Educational Revolutionary Academy. It&rsquo;s the ERA of Computing.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="global.html">Global</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li data-config="whatsappUrl"><a href="#">WhatsApp</a></li>
+          <li data-config="phone"><a href="#" data-fill></a></li>
+          <li data-config="email"><a href="#">Email</a></li>
+          <li data-config="instagramUrl"><a href="#">Instagram</a></li>
+          <li data-config="facebookUrl"><a href="#">Facebook</a></li>
+        </ul>
+      </div>
     </div>
+    <p class="fine">ERA Academy teaches through the Cisco Networking Academy (Netacad) programme. Cisco and Cisco Networking Academy are trademarks of Cisco Systems, Inc. ERA Academy is an independent academy and is not operated by Cisco. Other product and certification names belong to their owners.</p>
   </div>
 </footer>
+
+<a class="wa-float" href="#" data-config="whatsappUrl" aria-label="Chat with ERA Academy on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 21.5V18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  <span>WhatsApp</span>
+</a>
 <script src="assets/site.js"></script>
+<script src="assets/dynamic.js"></script>
 </body>
 </html>

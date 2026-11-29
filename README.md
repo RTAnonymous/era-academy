@@ -5,10 +5,13 @@ Static website for ERA Academy. No build step.
 ## Pages
 - `index.html` Home
 - `about.html` Vision and founders
-- `courses.html` Free and professional courses
+- `courses.html` Free and professional courses, careers for each, class timings
+- `events.html` Weekly events and sessions
+- `careers.html` Jobs board
+- `global.html` International enrolment
 
-## Links and settings
-Edit `site-config.js` (sign-up form, WhatsApp, email, social links, next batch date). Empty values are hidden on every page.
+## Weekly updates
+See [HOW-TO-EDIT.md](HOW-TO-EDIT.md). Events, class timings and jobs live in the `data/` folder. Contact links and the next batch date live in `site-config.js`.
 
 ## Founder photos
 Add these files and they appear on the About page automatically:
